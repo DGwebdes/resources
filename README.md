@@ -21,14 +21,14 @@ Maintained as a living document — updated as new links are added.
 ## Systems Programming & OS Internals
 
 - [Beej's Guides](https://beej.us/guide/) 
-- [Write a Shell in C](https://brennan.io/2015/01/16/write-a-shell-in-c/) 
 
 ---
 
 ## Algorithms & Data Structures
 
 - [VisuAlgo](https://visualgo.net/en) 
-- [Javascript Algorithms](https://github.com/trekhleb/javascript-algorithms) 
+- [Javascript Algorithms](https://github.com/trekhleb/javascript-algorithms)
+- [ArgoMaster](https://algomaster.io/) 
 
 ---
 
@@ -39,15 +39,6 @@ Maintained as a living document — updated as new links are added.
 - [Bash Guide](https://tldp.org/LDP/Bash-Beginners-Guide/html/) 
 - [GNU Bash Manual](https://www.gnu.org/software/bash/manual/html_node/index.html) 
 - [Bash Cheat Sheet](https://github.com/RehanSaeed/Bash-Cheat-Sheet) 
-  
----
-
-## Open Source & Dev Practice
-
-- [Nodejs Best Practices](https://github.com/goldbergyoni/nodebestpractices) 
-- [GitHub Open Source Guide](https://github.com/github/opensource.guide) 
-- [Microsoft Engineering Playbook](https://github.com/microsoft/code-with-engineering-playbook) 
-
 
 ---
 ---
