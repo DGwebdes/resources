@@ -16,6 +16,10 @@
 - [Safing](https://safing.io/) 
 - [NetBalancer](https://netbalancer.com/) 
 - [NetLimiter](https://www.netlimiter.com/) 
-- [GlassWire](https://www.glasswire.com/) 
+- [GlassWire](https://www.glasswire.com/)
+
+## ZTA
+
+- [Spiffe](https://spiffe.io/)
 
 ---
