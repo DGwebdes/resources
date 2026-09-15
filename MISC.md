@@ -1,13 +1,6 @@
 
 # Other Fields
 
-## Hardware & Tinkering
-
-- [1xBTS](https://github.com/chrismoos/1xbts) 
-- [How to Set Up a Raspberry Pi Email Server](https://www.sunfounder.com/blogs/news/how-to-set-up-a-raspberry-pi-email-server-a-complete-step-by-step-guide) 
-
----
-
 ## Streaming & Broadcasting
 
 - [LoL Esports Broadcasting Guide](https://github.com/SolitudeRA/LoL-Esports-Broadcasting-Guide) 
@@ -36,6 +29,7 @@
 
 *Non-technical reading, and writing/music-adjacent tools — kept as one topic since it's not meant to expand.*
 
+- [Icelandic Online](https://icelandiconline.com/) 
 - [Project Gutenberg](https://www.gutenberg.org/) 
 - [The Demon-Haunted World — Carl Sagan](https://archive.org/details/B-001-001-709/page/n11/mode/2up) 
 - [Tolkien Gateway](https://tolkiengateway.net/wiki/The_Silmarillion#Contents) 
@@ -44,12 +38,15 @@
 - [Beyond Music Theory — Cadences and Negative Harmony](https://www.beyondmusictheory.org/cadences-and-negative-harmony/) 
 - [Psychology of Intelligence Analysis](https://www.ialeia.org/docs/Psychology_of_Intelligence_Analysis.pdf) 
 - [Information Theory — Britannica](https://www.britannica.com/science/information-theory/Physiology) 
-- [Game Design Documents](https://gamescrye.com/resources/game-design-documents/) 
-- [Pro Writing Aid](https://prowritingaid.com/) 
-- [StudioBinder](https://www.studiobinder.com/) 
-- [Scriptslug](https://www.scriptslug.com/) 
-- [Fretjam](https://www.fretjam.com/) 
-- [Icelandic Online](https://icelandiconline.com/) 
 - [Eros and Logos — Stuart Kauffman](https://www.tandfonline.com/doi/full/10.1080/0969725X.2020.1754011) 
-- [In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia](https://pubmed.ncbi.nlm.nih.gov/42187087/) 
+- [In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia](https://pubmed.ncbi.nlm.nih.gov/42187087/)
 
+---
+
+## Websites Worth Knowing
+
+- [Fretjam](https://www.fretjam.com/)
+- [Scriptslug](https://www.scriptslug.com/) 
+- [StudioBinder](https://www.studiobinder.com/) 
+- [Pro Writing Aid](https://prowritingaid.com/)
+- [Game Design Documents](https://gamescrye.com/resources/game-design-documents/) 
