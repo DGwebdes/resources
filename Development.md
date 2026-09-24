@@ -5,8 +5,6 @@
 - [Patterns.dev — React](https://www.patterns.dev/react/) 
 - [Design Patterns PHP](https://designpatternsphp.readthedocs.io/en/latest/) 
 - [Typescript is Like C#](https://typescript-is-like-csharp.chrlschn.dev/) 
-- [System Design Handbook](https://www.systemdesignhandbook.com/guides/system-design/)
-- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework?hl=en) 
 
 ## Dev-Experience Tools
 
