@@ -6,6 +6,7 @@
 - [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) [FREE]
 - [CC4E — Computing Fundamentals](https://www.cc4e.com/) [FREE]
 - [Learn C++](https://www.learncpp.com/) [FREE]
+- [Nature of Code](https://natureofcode.com/) [FREE]
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) [FREE]
 
 ## Web / Development
@@ -32,11 +33,11 @@
 
 ## AI & Machine Learning
 
-- [Neural Networks: Zero to Hero — Karpathy](https://karpathy.ai/zero-to-hero.html) 
-- [CS50 AI](https://cs50.harvard.edu/ai/) 
-- [Elements of AI](https://www.elementsofai.com/) 
+- [Neural Networks: Zero to Hero — Karpathy](https://karpathy.ai/zero-to-hero.html) [FREE]
+- [CS50 AI](https://cs50.harvard.edu/ai/) [FREE]
+- [Elements of AI](https://www.elementsofai.com/) [FREE] 
 - [DeepLearning.AI Courses](https://www.deeplearning.ai/courses) 
-- [Microsoft AI For Beginners](https://microsoft.github.io/AI-For-Beginners/) 
+- [Microsoft AI For Beginners](https://microsoft.github.io/AI-For-Beginners/) [FREE]
 
 ## Agentic Coding
 
@@ -63,3 +64,4 @@
 - [systemd vs SysVinit vs OpenRC](https://cubepath.com/docs/comparison-guide/systemd-vs-sysvinit-vs-openrc) 
 
 ---
+*Basically most of everything here is FREE*
