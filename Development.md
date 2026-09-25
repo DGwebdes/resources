@@ -15,7 +15,6 @@
 
 - [Relay](https://github.com/facebook/relay) 
 - [Fate](https://github.com/nkzw-tech/fate) 
-- [React-Window](https://github.com/bvaughn/react-window) 
 
 ## Databases
 
@@ -31,15 +30,14 @@
 
 - [React Bits](https://reactbits.dev/) 
 - [Motion](https://motion.dev/) 
-- [Anime.js](https://github.com/juliangarnier/anime) 
 - [Shadcn](https://ui.shadcn.com/) 
 - [Huemint](https://huemint.com/) 
 - [Fluid Type Scale](https://www.fluid-type-scale.com/) 
 
 ## DevOps
 
-- [Backstage.io](https://backstage.io/)
-- [ELK Stack](https://www.elastic.co/elastic-stack/)
+- [Backstage.io](https://backstage.io/) 
+- [ELK Stack](https://www.elastic.co/elastic-stack/) 
 - [Killercoda](https://killercoda.com/) 
 
 ## Open Source & Dev Practice
