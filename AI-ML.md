@@ -41,7 +41,8 @@
 - [Prompt Injection Attacks](https://arxiv.org/html/2601.17548v1) 
 - [MatrAIx: Simulating the World with 8.3 Billion Persona Agents](https://arxiv.org/html/2608.04205v1) 
 - [Tragedy of the Cognitive Commons](https://arxiv.org/abs/2607.29380) 
-- [AI Agent Memory Design Guide](https://hidekazu-konishi.com/entry/ai_agent_memory_design_guide.html) 
+- [AI Agent Memory Design Guide](https://hidekazu-konishi.com/entry/ai_agent_memory_design_guide.html)
+- [Harness Engineering](https://x.com/impreiaxbt/status/2103884838474334642) 
 - [Robots, Agents, and World Models — VT Engineering](https://eng.vt.edu/magazine/stories/fall-2023/ai.html) 
 
 ---
