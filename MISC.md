@@ -48,5 +48,6 @@
 - [Fretjam](https://www.fretjam.com/)
 - [Scriptslug](https://www.scriptslug.com/) 
 - [StudioBinder](https://www.studiobinder.com/) 
-- [Pro Writing Aid](https://prowritingaid.com/)
+- [The Black List](https://blcklst.com/) 
+- [Pro Writing Aid](https://prowritingaid.com/) 
 - [Game Design Documents](https://gamescrye.com/resources/game-design-documents/) 
