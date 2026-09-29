@@ -20,6 +20,10 @@
 - [NetLimiter](https://www.netlimiter.com/) 
 - [GlassWire](https://www.glasswire.com/)
 
+## Cloud & K8s
+
+- [Kubernetes CNI](https://www.tigera.io/learn/guides/kubernetes-networking/kubernetes-cni/) 
+
 ## ZTA
 
 - [Spiffe](https://spiffe.io/)
