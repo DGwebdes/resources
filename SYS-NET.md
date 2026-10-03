@@ -11,7 +11,6 @@
 - [System Design Pattern](https://github.com/Sairyss/system-design-patterns) 
 - [The Map of System Topologies](https://itnext.io/the-map-of-system-topologies-e2d3d0b89618) 
 - [System Design Handbook](https://www.systemdesignhandbook.com/guides/system-design/) 
-- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework?hl=en) 
 
 ## Network Monitoring & Privacy Tools
 
@@ -23,6 +22,8 @@
 ## Cloud & K8s
 
 - [Kubernetes CNI](https://www.tigera.io/learn/guides/kubernetes-networking/kubernetes-cni/) 
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
+- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework?hl=en) 
 
 ## ZTA
 
