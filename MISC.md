@@ -1,8 +1,10 @@
 
 # Other Fields
 
-## Streaming & Broadcasting
+## Watch, Streaming & Broadcasting
 
+- [AnimeWaves](https://aniwaves.ru/) 
+- [Watch Series](https://watchseries.bar/home) 
 - [LoL Esports Broadcasting Guide](https://github.com/SolitudeRA/LoL-Esports-Broadcasting-Guide) 
 
 ### Platform Statistics & Analytics
