@@ -20,7 +20,8 @@ Maintained as a living document — updated as new links are added.
 
 ## Systems Programming & OS Internals
 
-- [Beej's Guides](https://beej.us/guide/) 
+- [Beej's Guides](https://beej.us/guide/)
+- [Teach Yourself CS](https://teachyourselfcs.com/) 
 
 ---
 
