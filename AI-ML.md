@@ -3,7 +3,8 @@
 ## Protocols & Standards
 
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
-- [Agent Client Protocol](https://agentclientprotocol.com/get-started/introduction) 
+- [Agent Client Protocol](https://agentclientprotocol.com/get-started/introduction)
+- [Agent2Agent Protocol](https://a2a-protocol.org/latest/) 
 - [Agents.md](https://agents.md/) 
 - [Skills.sh](https://www.skills.sh/) 
 
