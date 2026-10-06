@@ -1,14 +1,6 @@
 # Education
 
 
-## General / Foundational CS
-
-- [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) [FREE]
-- [CC4E — Computing Fundamentals](https://www.cc4e.com/) [FREE]
-- [Learn C++](https://www.learncpp.com/) [FREE]
-- [Nature of Code](https://natureofcode.com/) [FREE]
-- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) [FREE]
-
 ## Web / Development
 
 - [Full Stack Open](https://fullstackopen.com/en/#course-contents) [FREE]
