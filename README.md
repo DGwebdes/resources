@@ -21,7 +21,12 @@ Maintained as a living document — updated as new links are added.
 ## Systems Programming & OS Internals
 
 - [Beej's Guides](https://beej.us/guide/)
-- [Teach Yourself CS](https://teachyourselfcs.com/) 
+- [Teach Yourself CS](https://teachyourselfcs.com/)
+- [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) 
+- [CC4E — Computing Fundamentals](https://www.cc4e.com/) 
+- [Learn C++](https://www.learncpp.com/) 
+- [Nature of Code](https://natureofcode.com/) 
+- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) 
 
 ---
 
