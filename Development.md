@@ -13,7 +13,6 @@
 
 ## Frameworks & Libraries
 
-- [Relay](https://github.com/facebook/relay) 
 - [Fate](https://github.com/nkzw-tech/fate) 
 
 ## Databases
@@ -38,8 +37,7 @@
 
 - [Backstage.io](https://backstage.io/) 
 - [ELK Stack](https://www.elastic.co/elastic-stack/) 
-- [Killercoda](https://killercoda.com/)
-- [Linux SysAdmin](https://cycle.io/learn/linux-system-administration) 
+- [Killercoda](https://killercoda.com/) 
 
 ## Open Source & Dev Practice
 
