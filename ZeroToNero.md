@@ -1,6 +1,15 @@
 # Web & Software Development
 
 
+## System Design
+
+- [System Design Primer](https://github.com/donnemartin/system-design-primer) 
+- [System Design Pattern](https://github.com/Sairyss/system-design-patterns) 
+- [System Design Handbook](https://www.systemdesignhandbook.com/guides/system-design/) 
+- [The Map of System Topologies](https://itnext.io/the-map-of-system-topologies-e2d3d0b89618) 
+
+---
+
 ## Client-side
 
 ### DX
@@ -40,11 +49,21 @@
 
 ---
 
-## Spec-DD
+## Cloud & K8s
 
+- [Kubernetes CNI](https://www.tigera.io/learn/guides/kubernetes-networking/kubernetes-cni/) 
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
+- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework?hl=en) 
+
+---
+
+## AI/ML
+
+### Spec-Driven-Development
+
+- [Skills](https://www.skills.sh/) 
 - [Agents.md](https://agents.md/)
 - [Agent Skills](https://agentskills.io/home) 
-- [Skills](https://www.skills.sh/) 
 
 ### Protocols & Standards
 

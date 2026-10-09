@@ -36,6 +36,8 @@
 
 ## General Security (AppSec / Recon / Scanning)
 
+- [Sysinternals](https://learn.microsoft.com/en-us/sysinternals/) 
+- [OverTheWire Wargames](https://overthewire.org/wargames/) 
 - [Shodan Cheat Sheet](https://github.com/DAEMON-404/Shodan_Cheet-Sheet) 
 - [BuiltWith](https://builtwith.com/) 
 - [WhatWeb](https://whatweb.net/) 
@@ -43,6 +45,10 @@
 - [KeePassXC](https://keepassxc.org/) 
 - [Tails](https://tails.net/index.en.html) 
 - [GrapheneOS](https://grapheneos.org/) 
+
+## ZTA
+
+- [Spiffe](https://spiffe.io/)
 
 ## Write-ups & Case Studies
 
@@ -59,4 +65,4 @@
 - [Maltego](https://www.maltego.com/) 
 - [GhostTrack](https://github.com/HunxByts/GhostTrack) 
 
----
+===

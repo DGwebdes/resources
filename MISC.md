@@ -9,7 +9,7 @@
 
 ---
 
-### Platform Statistics & Analytics
+## Platform Statistics & Analytics
 
 - [Streams Charts](https://streamscharts.com/overview) 
 - [Twitch Tracker](https://twitchtracker.com/statistics/games) 
