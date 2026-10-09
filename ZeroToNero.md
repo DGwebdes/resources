@@ -3,33 +3,33 @@
 
 ## Client-side
 
+### DX
+
 - [Fate](https://github.com/nkzw-tech/fate) 
-- [fnm](https://github.com/Schniz/fnm) 
 
-### UI & Design
+### UI/UX
 
-- [React Bits](https://reactbits.dev/) 
 - [Motion](https://motion.dev/) 
-- [Shadcn](https://ui.shadcn.com/) 
+- [Shadcn](https://ui.shadcn.com/)
+- [React Bits](https://reactbits.dev/) 
 - [Huemint](https://huemint.com/) 
 - [Fluid Type Scale](https://www.fluid-type-scale.com/) 
 
 ---
 
-## Server-side
+## Backend-side
 
+### Server
+
+- [fnm](https://github.com/Schniz/fnm) 
 - [PM2](https://github.com/Unitech/pm2) 
 
----
-
-## Databases
+### Databases
 
 - [SQLBolt](https://sqlbolt.com/) 
 - [SQLite Tutorial](https://www.sqlitetutorial.net/) 
 
----
-
-## Security
+### Security
 
 - [npq](https://github.com/lirantal/npq) 
 - [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize) 
