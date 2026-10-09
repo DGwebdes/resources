@@ -34,7 +34,6 @@
 ## Agentic Coding
 
 - [Prompt Engineering](https://www.promptingguide.ai/) 
-- [Agent Skills](https://agentskills.io/home) 
 - [AI Hero](https://www.aihero.dev/) 
 
 
