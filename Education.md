@@ -25,11 +25,11 @@
 
 ## AI & Machine Learning
 
-- [Neural Networks: Zero to Hero — Karpathy](https://karpathy.ai/zero-to-hero.html) [FREE]
 - [CS50 AI](https://cs50.harvard.edu/ai/) [FREE]
 - [Elements of AI](https://www.elementsofai.com/) [FREE] 
 - [DeepLearning.AI Courses](https://www.deeplearning.ai/courses) 
 - [Microsoft AI For Beginners](https://microsoft.github.io/AI-For-Beginners/) [FREE]
+- [Neural Networks: Zero to Hero — Karpathy](https://karpathy.ai/zero-to-hero.html) [FREE]
 
 ## Agentic Coding
 
@@ -54,6 +54,17 @@
 - [What Are Deadlocks? How to Prevent Them](https://www.mathworks.com/products/polyspace/static-analysis-notes/what-deadlocks-how-prevent-during-software-development.html) 
 - [systemd vs SysVinit vs OpenRC](https://cubepath.com/docs/comparison-guide/systemd-vs-sysvinit-vs-openrc)
 - [Git at Scale](https://cursor.com/blog/git-at-any-scale#whats-hard-about-git) 
+
+#### AI/ML
+
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762) 
+- [Prompt Injection Attacks](https://arxiv.org/html/2601.17548v1) 
+- [MatrAIx: Simulating the World with 8.3 Billion Persona Agents](https://arxiv.org/html/2608.04205v1) 
+- [Tragedy of the Cognitive Commons](https://arxiv.org/abs/2607.29380) 
+- [AI Agent Memory Design Guide](https://hidekazu-konishi.com/entry/ai_agent_memory_design_guide.html)
+- [Harness Engineering](https://x.com/impreiaxbt/status/2103884838474334642) 
+- [Robots, Agents, and World Models — VT Engineering](https://eng.vt.edu/magazine/stories/fall-2023/ai.html) 
+
 
 ---
 *Basically most of everything here is FREE*

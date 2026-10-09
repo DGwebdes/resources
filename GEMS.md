@@ -1,2 +1,53 @@
-# Cool & Useful
+# Cool & Useful Gems
 
+## Top-Tier GEM
+
+- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) 
+
+---
+
+## Programming and Development Related
+
+- [LiveKit](https://livekit.com/)
+- [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) 
+- [openWakeWord](https://github.com/dscripka/openWakeWord) 
+- [Backstage.io](https://backstage.io/) 
+- [Killercoda](https://killercoda.com/) 
+
+---
+
+## Language Specific
+
+- [Patterns.dev: React](https://www.patterns.dev/react/) 
+- [Design Patterns PHP](https://designpatternsphp.readthedocs.io/en/latest/) 
+- [Typescript is Like C#](https://typescript-is-like-csharp.chrlschn.dev/) 
+- [CC4E — Computing Fundamentals](https://www.cc4e.com/) 
+- [Learn C++](https://www.learncpp.com/) 
+
+---
+
+## Tutorial in General
+
+- [Vulkan Tutorial](https://vulkan-tutorial.com/) 
+- [Vulkan.org — Learn](https://www.vulkan.org/learn) 
+- [vkguide.dev](https://vkguide.dev/) 
+
+---
+
+## Websites Worth Knowing
+
+- [Fretjam](https://www.fretjam.com/)
+- [Scriptslug](https://www.scriptslug.com/) 
+- [StudioBinder](https://www.studiobinder.com/) 
+- [The Black List](https://blcklst.com/) 
+- [Pro Writing Aid](https://prowritingaid.com/) 
+- [Game Design Documents](https://gamescrye.com/resources/game-design-documents/) 
+
+---
+
+## More AI
+
+- [LM Studio JS](https://github.com/lmstudio-ai/lmstudio-js) 
+- [LingBot World](https://github.com/Robbyant/lingbot-world) 
+- [Voicebox](https://github.com/jamiepine/voicebox) 
+- [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam) 
