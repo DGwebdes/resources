@@ -23,7 +23,14 @@ Maintained as a living document — updated as new links are added.
 - [Beej's Guides](https://beej.us/guide/)
 - [Teach Yourself CS](https://teachyourselfcs.com/)
 - [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) 
-- [Nature of Code](https://natureofcode.com/) 
+- [Nature of Code](https://natureofcode.com/)
+
+### System Design
+
+- [System Design Primer](https://github.com/donnemartin/system-design-primer) 
+- [System Design Pattern](https://github.com/Sairyss/system-design-patterns) 
+- [System Design Handbook](https://www.systemdesignhandbook.com/guides/system-design/) 
+- [The Map of System Topologies](https://itnext.io/the-map-of-system-topologies-e2d3d0b89618) 
 
 ---
 
