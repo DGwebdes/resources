@@ -34,6 +34,13 @@
 
 ---
 
+## Ethical Hacking
+
+- [Metasploit Unleashed](https://www.offsec.com/metasploit-unleashed/) [FREE]
+- [Fundamentals of Browser Exploitation](https://browser.training.ret2.systems/welcome)
+
+---
+
 ## Websites Worth Knowing
 
 - [Fretjam](https://www.fretjam.com/)
