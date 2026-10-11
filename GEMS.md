@@ -17,11 +17,11 @@
 
 ## Language Specific
 
-- [Patterns.dev: React](https://www.patterns.dev/react/) 
-- [Design Patterns PHP](https://designpatternsphp.readthedocs.io/en/latest/) 
+- [Learn C++](https://www.learncpp.com/) 
 - [Typescript is Like C#](https://typescript-is-like-csharp.chrlschn.dev/) 
 - [CC4E — Computing Fundamentals](https://www.cc4e.com/) 
-- [Learn C++](https://www.learncpp.com/) 
+- [Design Patterns PHP](https://designpatternsphp.readthedocs.io/en/latest/) 
+- [Patterns.dev: React](https://www.patterns.dev/react/) 
 
 ---
 
