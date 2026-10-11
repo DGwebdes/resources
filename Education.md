@@ -8,20 +8,12 @@
 
 ## Cloud, DevOps & Infrastructure
 
-- [Kubernetes KCNA](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) 
 - [Github Actions](https://learn.github.com/certification/ACTIONS) 
 - [Terraform Associate](https://developer.hashicorp.com/certifications/infrastructure-automation) 
-- [AWS AI Practicioner](https://aws.amazon.com/certification/certified-ai-practitioner/) 
-- [AWS Cloud Practicioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) 
 - [Linux Foundation IT Associate](https://training.linuxfoundation.org/certification/certified-it-associate/) 
+- [Kubernetes KCNA](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) 
 
-
-## Security — Red Team & Offensive
-
-- [Metasploit Unleashed](https://www.offsec.com/metasploit-unleashed/) [FREE]
-- [Fundamentals of Browser Exploitation](https://browser.training.ret2.systems/welcome)
-- [GIAC GWAPT Certification](https://www.giac.org/certifications/web-application-penetration-tester-gwapt) 
-
+---
 
 ## AI & Machine Learning
 
@@ -31,11 +23,7 @@
 - [Microsoft AI For Beginners](https://microsoft.github.io/AI-For-Beginners/) [FREE]
 - [Neural Networks: Zero to Hero — Karpathy](https://karpathy.ai/zero-to-hero.html) [FREE]
 
-## Agentic Coding
-
-- [Prompt Engineering](https://www.promptingguide.ai/) 
-- [AI Hero](https://www.aihero.dev/) 
-
+---
 
 ### Books / References
 
