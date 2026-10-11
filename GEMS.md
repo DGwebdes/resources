@@ -8,11 +8,10 @@
 
 ## Programming and Development Related
 
-- [LiveKit](https://livekit.com/)
-- [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) 
-- [openWakeWord](https://github.com/dscripka/openWakeWord) 
 - [Backstage.io](https://backstage.io/) 
 - [Killercoda](https://killercoda.com/) 
+- [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) 
+- [openWakeWord](https://github.com/dscripka/openWakeWord) 
 
 ---
 
@@ -54,7 +53,8 @@
 
 ## More AI
 
+- [LiveKit](https://livekit.com/) 
+- [Voicebox](https://github.com/jamiepine/voicebox) 
 - [LM Studio JS](https://github.com/lmstudio-ai/lmstudio-js) 
 - [LingBot World](https://github.com/Robbyant/lingbot-world) 
-- [Voicebox](https://github.com/jamiepine/voicebox) 
 - [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam) 
