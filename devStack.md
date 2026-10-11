@@ -1,15 +1,6 @@
 # Web & Software Development
 
 
-## System Design
-
-- [System Design Primer](https://github.com/donnemartin/system-design-primer) 
-- [System Design Pattern](https://github.com/Sairyss/system-design-patterns) 
-- [System Design Handbook](https://www.systemdesignhandbook.com/guides/system-design/) 
-- [The Map of System Topologies](https://itnext.io/the-map-of-system-topologies-e2d3d0b89618) 
-
----
-
 ## Client-side
 
 ### DX
@@ -62,8 +53,10 @@
 ### Spec-Driven-Development
 
 - [Skills](https://www.skills.sh/) 
-- [Agents.md](https://agents.md/)
+- [Agents.md](https://agents.md/) 
 - [Agent Skills](https://agentskills.io/home) 
+- [Prompt Engineering](https://www.promptingguide.ai/) 
+- [AI Hero](https://www.aihero.dev/) 
 
 ### Protocols & Standards
 
