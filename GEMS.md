@@ -8,10 +8,11 @@
 
 ## Programming and Development Related
 
-- [Backstage.io](https://backstage.io/) 
 - [Killercoda](https://killercoda.com/) 
+- [Backstage.io](https://backstage.io/) 
 - [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) 
 - [openWakeWord](https://github.com/dscripka/openWakeWord) 
+- [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize) 
 
 ---
 
