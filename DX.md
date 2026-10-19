@@ -3,10 +3,6 @@
 
 ## Client-side
 
-### DX
-
-- [Fate](https://github.com/nkzw-tech/fate) 
-
 ### UI/UX
 
 - [Motion](https://motion.dev/) 
@@ -19,24 +15,10 @@
 
 ## Backend-side
 
-### Server
-
-- [fnm](https://github.com/Schniz/fnm) 
-- [PM2](https://github.com/Unitech/pm2) 
-
 ### Databases
 
 - [SQLBolt](https://sqlbolt.com/) 
 - [SQLite Tutorial](https://www.sqlitetutorial.net/) 
-
-### Security
-
-- [npq](https://github.com/lirantal/npq) 
-- [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize) 
-
----
-
-## DevOps
 
 ---
 
