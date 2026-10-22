@@ -4,17 +4,6 @@ A curated list of resources across Computer Science, Web Development, Security, 
 Maintained as a living document — updated as new links are added.
 
 ---
-
-## Table of Contents
-
-**Computer Science & Development**
-- [Systems Programming & OS Internals](#systems-programming--os-internals)
-- [Algorithms & Data Structures](#algorithms--data-structures)
-- [Linux & Command Line](#linux--command-line)
-- [System Design](#system-design)
-- [Open Source & Dev Practice](#open-source--dev-practice)
-
----
 ---
 
 # Computer Science & Development
