@@ -10,7 +10,8 @@
 
 - [Github Actions](https://learn.github.com/certification/ACTIONS) 
 - [Terraform Associate](https://developer.hashicorp.com/certifications/infrastructure-automation) 
-- [Linux Foundation IT Associate](https://training.linuxfoundation.org/certification/certified-it-associate/) 
+- [Linux Foundation IT Associate](https://training.linuxfoundation.org/certification/certified-it-associate/)
+- [MS Azure Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/?practice-assessment-type=certification) 
 - [Kubernetes KCNA](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) 
 
 ---
