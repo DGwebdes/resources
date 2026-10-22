@@ -51,4 +51,4 @@ Maintained as a living document — updated as new links are added.
 ---
 ---
 
-*Last updated: August 2026*
+*Last updated: October 2026*
