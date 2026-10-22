@@ -9,8 +9,9 @@ Maintained as a living document — updated as new links are added.
 
 **Computer Science & Development**
 - [Systems Programming & OS Internals](#systems-programming--os-internals)
-- [Linux & Command Line](#linux--command-line)
 - [Algorithms & Data Structures](#algorithms--data-structures)
+- [Linux & Command Line](#linux--command-line)
+- [System Design](#system-design)
 - [Open Source & Dev Practice](#open-source--dev-practice)
 
 ---
