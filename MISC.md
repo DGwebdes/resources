@@ -37,6 +37,7 @@
 
 *Non-technical reading, and writing/music-adjacent tools — kept as one topic since it's not meant to expand.*
 
+- [BDEbooks](https://bdebooks.com/en/ebooks/) 
 - [Icelandic Online](https://icelandiconline.com/) 
 - [Project Gutenberg](https://www.gutenberg.org/) 
 - [Tolkien Gateway](https://tolkiengateway.net/wiki/The_Silmarillion#Contents) 
