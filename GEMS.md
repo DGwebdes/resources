@@ -17,9 +17,17 @@
 
 ---
 
+## Tech Related
+
+- [W3Tech](https://w3techs.com/)
+- [ThousandEyes](https://www.thousandeyes.com/outages/)
+
+---
+
 ## Language Specific
 
-- [Learn C++](https://www.learncpp.com/) 
+- [Learn C++](https://www.learncpp.com/)
+- [C# Player's Guide](https://online.fliphtml5.com/lvxmc/gllw/#p=1) 
 - [Typescript is Like C#](https://typescript-is-like-csharp.chrlschn.dev/) 
 - [CC4E — Computing Fundamentals](https://www.cc4e.com/) 
 - [Design Patterns PHP](https://designpatternsphp.readthedocs.io/en/latest/) 
@@ -49,7 +57,7 @@
 - [StudioBinder](https://www.studiobinder.com/) 
 - [The Black List](https://blcklst.com/) 
 - [Pro Writing Aid](https://prowritingaid.com/) 
-- [Game Design Documents](https://gamescrye.com/resources/game-design-documents/) 
+- [Game Design Documents](https://gamescrye.com/resources/game-design-documents/)
 
 ---
 
