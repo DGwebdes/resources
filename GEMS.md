@@ -11,9 +11,10 @@
 
 - [Killercoda](https://killercoda.com/) 
 - [Backstage.io](https://backstage.io/) 
+- [Happy Coding](https://happycoding.io/tutorials/) 
 - [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) 
 - [openWakeWord](https://github.com/dscripka/openWakeWord) 
-- [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize) 
+- [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize)
 
 ---
 
