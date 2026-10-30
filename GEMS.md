@@ -2,7 +2,7 @@
 
 ## Top-Tier GEM
 
-- [HPB Networking](https://hpbn.co/) 
+- [HPB Network](https://hpbn.co/) 
 - [Nature of Code](https://natureofcode.com/) 
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) 
 
@@ -13,9 +13,9 @@
 - [Killercoda](https://killercoda.com/) 
 - [Backstage.io](https://backstage.io/) 
 - [Happy Coding](https://happycoding.io/tutorials/) 
+- [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize) 
 - [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) 
 - [openWakeWord](https://github.com/dscripka/openWakeWord) 
-- [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize)
 
 ---
 
@@ -37,11 +37,11 @@
 
 ---
 
-## Tutorial in General
+## Tutorial on Graphics and Shaders
 
+- [vkguide.dev](https://vkguide.dev/) 
 - [Vulkan Tutorial](https://vulkan-tutorial.com/) 
 - [Vulkan.org — Learn](https://www.vulkan.org/learn) 
-- [vkguide.dev](https://vkguide.dev/)
 - [Learn OpenGL](https://learnopengl.com/Introduction) 
 
 ---
