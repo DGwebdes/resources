@@ -33,6 +33,13 @@ Maintained as a living document — updated as new links are added.
 
 ---
 
+## Networking
+
+- [HPB Network](https://hpbn.co/) 
+- [Practical Networking](https://www.practicalnetworking.net/) 
+
+---
+
 ## System Design
 
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) 
