@@ -2,7 +2,6 @@
 
 ## Top-Tier GEM
 
-- [HPB Network](https://hpbn.co/) 
 - [Nature of Code](https://natureofcode.com/) 
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) 
 
