@@ -46,6 +46,12 @@
 - [PWN.College](https://pwn.college/)
 - [ZMap Project](https://zmap.io/)
 
+## Frameworks
+
+- [ISSAF](https://seminar.vercel.app/ch2/issaf.html)
+- [OWASP WSTG](https://owasp.org/projects/web-security-testing-guide)
+- [MitreATT&CK](https://attack.mitre.org/)
+
 ## ZTA
 
 - [Spiffe](https://spiffe.io/)
@@ -61,7 +67,7 @@
 
 ---
 
-## Write-ups & Case Studies
+# Write-ups & Case Studies
 
 - [Tesla XSS Bug Bounty Write-up](https://www.securityweek.com/tesla-awards-researcher-10000-after-finding-xss-vulnerability/) 
 - [Cloudflare July 2019 Outage — Regex Backtracking](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/#appendix-about-regular-expression-backtracking) 
