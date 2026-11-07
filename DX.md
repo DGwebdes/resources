@@ -1,14 +1,5 @@
 # Web & Software Development
 
-
-## Client-side
-
-### UI/UX
-
-- [Motion](https://motion.dev/) 
-- [Shadcn](https://ui.shadcn.com/)
-- [React Bits](https://reactbits.dev/) 
-- [Huemint](https://huemint.com/) 
 - [Fluid Type Scale](https://www.fluid-type-scale.com/) 
 
 ---
