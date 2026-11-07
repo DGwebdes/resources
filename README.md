@@ -53,9 +53,50 @@ Maintained as a living document — updated as new links are added.
 
 - [Nodejs Best Practices](https://github.com/goldbergyoni/nodebestpractices) 
 - [GitHub Open Source Guide](https://github.com/github/opensource.guide) 
-- [Microsoft Engineering Playbook](https://github.com/microsoft/code-with-engineering-playbook) 
+- [Microsoft Engineering Playbook](https://github.com/microsoft/code-with-engineering-playbook)
+
+---
+
+## Web & Software Development
+
+- [Fluid Type Scale](https://www.fluid-type-scale.com/) 
+
+---
+
+### Backend-side
+
+#### Databases
+
+- [SQLBolt](https://sqlbolt.com/) 
+- [SQLite Tutorial](https://www.sqlitetutorial.net/) 
+
+---
+
+### Cloud & K8s
+
+- [Kubernetes CNI](https://www.tigera.io/learn/guides/kubernetes-networking/kubernetes-cni/) 
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
+- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework?hl=en) 
+
+---
+
+### AI/ML
+
+#### Spec-Driven-Development
+
+- [Skills](https://www.skills.sh/) 
+- [Agents.md](https://agents.md/) 
+- [Agent Skills](https://agentskills.io/home) 
+- [Prompt Engineering](https://www.promptingguide.ai/) 
+- [AI Hero](https://www.aihero.dev/) 
+
+#### Protocols & Standards
+
+- [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
+- [Agent Client Protocol](https://agentclientprotocol.com/get-started/introduction)
+- [Agent2Agent Protocol](https://a2a-protocol.org/latest/) 
 
 ---
 ---
 
-*Last updated: October 2026*
+*Last updated: November 2026*
