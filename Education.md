@@ -5,6 +5,7 @@
 
 - [Full Stack Open](https://fullstackopen.com/en/#course-contents) [FREE]
 - [Vercel Academy](https://vercel.com/academy) [FREE]
+- [The Missing Link](https://courses.lumenlearning.com/suny-the-missing-link-an-introduction-to-web-development-and-programming/) [FREE]
 
 ## Cloud, DevOps & Infrastructure
 
@@ -24,7 +25,9 @@
 - [Elements of AI](https://www.elementsofai.com/) [FREE] 
 - [DeepLearning.AI Courses](https://www.deeplearning.ai/courses) 
 - [Microsoft AI For Beginners](https://microsoft.github.io/AI-For-Beginners/) [FREE]
-- [Neural Networks: Zero to Hero — Karpathy](https://karpathy.ai/zero-to-hero.html) [FREE]
+- [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) [FREE]
+- [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/) [FREE]
+- [Mathematics for Machine Learning](https://mml-book.github.io/) [FREE]
 
 ---
 
