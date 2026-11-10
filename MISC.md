@@ -38,12 +38,17 @@
 *Non-technical reading, and writing/music-adjacent tools — kept as one topic since it's not meant to expand.*
 
 - [BDEbooks](https://bdebooks.com/en/ebooks/) 
-- [Icelandic Online](https://icelandiconline.com/) 
-- [Project Gutenberg](https://www.gutenberg.org/) 
 - [Tolkien Gateway](https://tolkiengateway.net/wiki/The_Silmarillion#Contents) 
+- [Project Gutenberg](https://www.gutenberg.org/) 
 - [The Demon-Haunted World — Carl Sagan](https://archive.org/details/B-001-001-709/page/n11/mode/2up) 
-- [Beyond Music Theory — Cadences and Negative Harmony](https://www.beyondmusictheory.org/cadences-and-negative-harmony/) 
 - [Information Theory — Britannica](https://www.britannica.com/science/information-theory/Physiology) 
 - [In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia](https://pubmed.ncbi.nlm.nih.gov/42187087/)
 
-===
+---
+
+## Learn Cool Stuff
+
+- [Learn Icelandic](https://icelandiconline.com/)
+- [Learn Japanese](https://www.tofugu.com/learn-japanese/)
+- [Organic Chemistty](https://www.masterorganicchemistry.com/)
+- [Beyond Music Theory — Cadences and Negative Harmony](https://www.beyondmusictheory.org/cadences-and-negative-harmony/) 
