@@ -43,6 +43,11 @@
 - [Vulkan.org — Learn](https://www.vulkan.org/learn) 
 - [Learn OpenGL](https://learnopengl.com/Introduction) 
 
+### On Games
+
+- [Fast-Paced Multiplayer](https://www.gabrielgambetta.com/client-side-prediction-live-demo.html)
+- [Source Multiplayer Networking](https://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking?language=fr) 
+
 ---
 
 ## Ethical Hacking
@@ -71,3 +76,5 @@
 - [LingBot World](https://github.com/Robbyant/lingbot-world) 
 - [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam)
 - [An Alien Mind](https://openai.com/index/an-alien-mind/) **Article**
+
+---
