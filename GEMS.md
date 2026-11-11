@@ -41,7 +41,9 @@
 - [vkguide.dev](https://vkguide.dev/) 
 - [Vulkan Tutorial](https://vulkan-tutorial.com/) 
 - [Vulkan.org — Learn](https://www.vulkan.org/learn) 
-- [Learn OpenGL](https://learnopengl.com/Introduction) 
+- [The Book of Shaders](https://thebookofshaders.com/) 
+- [Learn OpenGL](https://learnopengl.com/Introduction)
+- [GPU Shaders](https://shader-tutorial.dev/) 
 
 ### On Games
 
