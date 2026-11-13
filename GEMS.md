@@ -18,10 +18,11 @@
 
 ---
 
-## Tech Related
+## General
 
 - [W3Tech](https://w3techs.com/)
 - [ThousandEyes](https://www.thousandeyes.com/outages/)
+- [Computer Hope](https://www.computerhope.com/issues/ch001262.htm)
 
 ---
 
