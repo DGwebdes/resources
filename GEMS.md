@@ -11,11 +11,10 @@
 
 - [Killercoda](https://killercoda.com/) 
 - [Backstage.io](https://backstage.io/) 
-- [Happy Coding](https://happycoding.io/tutorials/) 
+- [Happy Coding](https://happycoding.io/tutorials/)
+- [Making Software](https://www.makingsoftware.com/) 
 - [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize) 
-- [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) 
-- [openWakeWord](https://github.com/dscripka/openWakeWord) 
-
+- [openWakeWord](https://github.com/dscripka/openWakeWord)
 ---
 
 ## General
@@ -45,6 +44,10 @@
 - [The Book of Shaders](https://thebookofshaders.com/) 
 - [Learn OpenGL](https://learnopengl.com/Introduction)
 - [GPU Shaders](https://shader-tutorial.dev/) 
+
+### Tools
+
+- [glTF-Transform](https://github.com/donmccurdy/glTF-Transform) 
 
 ### On Games
 
