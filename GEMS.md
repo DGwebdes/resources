@@ -62,6 +62,7 @@
 
 ## Websites Worth Knowing
 
+- [LinkMap](https://linkmap.in/) 
 - [Fretjam](https://www.fretjam.com/)
 - [Scriptslug](https://www.scriptslug.com/) 
 - [StudioBinder](https://www.studiobinder.com/) 
