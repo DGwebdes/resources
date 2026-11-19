@@ -32,7 +32,8 @@
 - [Typescript is Like C#](https://typescript-is-like-csharp.chrlschn.dev/) 
 - [CC4E — Computing Fundamentals](https://www.cc4e.com/) 
 - [Design Patterns PHP](https://designpatternsphp.readthedocs.io/en/latest/) 
-- [Patterns.dev: React](https://www.patterns.dev/react/) 
+- [Patterns.dev: React](https://www.patterns.dev/react/)
+- [SourceMaking](https://sourcemaking.com/) 
 
 ---
 
@@ -52,7 +53,8 @@
 ### On Games
 
 - [Fast-Paced Multiplayer](https://www.gabrielgambetta.com/client-side-prediction-live-demo.html)
-- [Source Multiplayer Networking](https://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking?language=fr) 
+- [Source Multiplayer Networking](https://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking?language=fr)
+- [Game Programming Patterns](https://gameprogrammingpatterns.com/contents.html) 
 
 ---
 
