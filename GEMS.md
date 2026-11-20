@@ -22,7 +22,8 @@
 - [W3Tech](https://w3techs.com/)
 - [ThousandEyes](https://www.thousandeyes.com/outages/)
 - [Computer Hope](https://www.computerhope.com/issues/ch001262.htm)
-- [SourceMaking](https://sourcemaking.com/) 
+- [SourceMaking](https://sourcemaking.com/)
+- [Math In Code](https://learn.modernagecoders.com/blog/role-of-mathematics-programming-logical-problem-solving) 
 
 ### Boot
 
@@ -48,7 +49,9 @@
 - [Vulkan.org — Learn](https://www.vulkan.org/learn) 
 - [The Book of Shaders](https://thebookofshaders.com/) 
 - [Learn OpenGL](https://learnopengl.com/Introduction)
-- [GPU Shaders](https://shader-tutorial.dev/) 
+- [GPU Shaders](https://shader-tutorial.dev/)
+- [Shader Tutorials](https://www.ronja-tutorials.com/)
+- [Geometric Shapes](https://www.fragments.supply/techniques/geometric-shapes) 
 
 ### Tools
 
