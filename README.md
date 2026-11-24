@@ -60,16 +60,18 @@ Maintained as a living document — updated as new links are added.
 ## Web & Software Development
 
 - [Simple Icons](https://simpleicons.org/?q=ram) 
-- [Fluid Type Scale](https://www.fluid-type-scale.com/) 
-
----
+- [Fluid Type Scale](https://www.fluid-type-scale.com/)
 
 ### Backend-side
 
 #### Databases
 
 - [SQLBolt](https://sqlbolt.com/) 
-- [SQLite Tutorial](https://www.sqlitetutorial.net/) 
+- [SQLite Tutorial](https://www.sqlitetutorial.net/)
+
+### DevOps
+
+- [DevOps Roadmap](https://github.com/milanm/DevOps-Roadmap) 
 
 ---
 
@@ -81,9 +83,9 @@ Maintained as a living document — updated as new links are added.
 
 ---
 
-### AI/ML
+## AI/ML
 
-#### Spec-Driven-Development
+### Spec-Driven-Development
 
 - [Skills](https://www.skills.sh/) 
 - [Agents.md](https://agents.md/) 
@@ -91,7 +93,7 @@ Maintained as a living document — updated as new links are added.
 - [Prompt Engineering](https://www.promptingguide.ai/) 
 - [AI Hero](https://www.aihero.dev/) 
 
-#### Protocols & Standards
+### Protocols & Standards
 
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
 - [Agent Client Protocol](https://agentclientprotocol.com/get-started/introduction)
