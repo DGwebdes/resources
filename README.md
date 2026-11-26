@@ -97,7 +97,14 @@ Maintained as a living document — updated as new links are added.
 
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
 - [Agent Client Protocol](https://agentclientprotocol.com/get-started/introduction)
-- [Agent2Agent Protocol](https://a2a-protocol.org/latest/) 
+- [Agent-Agent Protocol](https://a2a-protocol.org/latest/)
+- [Agent to UI](https://a2ui.org/)
+
+### ML Training
+
+- [Liner AI](https://liner.ai/)
+- [ML Console](https://mlconsole.com/) 
+- [Teachable Machine](https://teachablemachine.withgoogle.com/)
 
 ---
 ---
