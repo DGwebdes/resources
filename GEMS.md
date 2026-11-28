@@ -81,16 +81,19 @@
 - [The Black List](https://blcklst.com/) 
 - [Pro Writing Aid](https://prowritingaid.com/) 
 - [Game Design Documents](https://gamescrye.com/resources/game-design-documents/)
+- [Khada - Model Viewer LoL](https://modelviewer.lol/) 
 
 ---
 
 ## More AI
 
-- [LiveKit](https://livekit.com/) 
+- [OpenCV](https://opencv.org/) 
+- [LiveKit](https://livekit.com/)
 - [Voicebox](https://github.com/jamiepine/voicebox) 
 - [LM Studio JS](https://github.com/lmstudio-ai/lmstudio-js) 
 - [LingBot World](https://github.com/Robbyant/lingbot-world) 
 - [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam)
+- [MediaPipe Tasks](https://developers.google.com/edge/mediapipe/solutions) 
 - [An Alien Mind](https://openai.com/index/an-alien-mind/) **Article**
 
 ---
