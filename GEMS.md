@@ -97,3 +97,17 @@
 - [An Alien Mind](https://openai.com/index/an-alien-mind/) **Article**
 
 ---
+
+## Reading List
+
+- [Git at Scale](https://cursor.com/blog/git-at-any-scale#whats-hard-about-git) <sup>top</sup>
+- [CVSS User Guide](https://www.first.org/cvss/user-guide) 
+- [RFC 9110 — HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html)
+- [Encrypted DNS in Browsers — Cloudflare](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/encrypted-dns-browsers/) 
+- [What Are Deadlocks? How to Prevent Them](https://www.mathworks.com/products/polyspace/static-analysis-notes/what-deadlocks-how-prevent-during-software-development.html) 
+- [The History of Cloud Computing, Explained](https://www.techtarget.com/whatis/feature/The-history-of-cloud-computing-explained) 
+- [Deployment Strategies: Types, Trade-offs, and How to Choose](https://circleci.com/blog/deployment-strategies-types-trade-offs-and-how-to-choose/) 
+- [systemd vs SysVinit vs OpenRC](https://cubepath.com/docs/comparison-guide/systemd-vs-sysvinit-vs-openrc)
+- [Guide to Parsing](https://tomassetti.me/guide-parsing-algorithms-terminology/) 
+
+----
