@@ -72,6 +72,18 @@
 
 ---
 
+## More AI
+
+- [LiveKit](https://livekit.com/)
+- [OpenCV](https://opencv.org/) 
+- [Voicebox](https://github.com/jamiepine/voicebox) 
+- [LM Studio JS](https://github.com/lmstudio-ai/lmstudio-js) 
+- [LingBot World](https://github.com/Robbyant/lingbot-world) 
+- [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam)
+- [MediaPipe Tasks](https://developers.google.com/edge/mediapipe/solutions) 
+
+---
+
 ## Websites Worth Knowing
 
 - [LinkMap](https://linkmap.in/) 
@@ -85,19 +97,6 @@
 
 ---
 
-## More AI
-
-- [LiveKit](https://livekit.com/)
-- [OpenCV](https://opencv.org/) 
-- [Voicebox](https://github.com/jamiepine/voicebox) 
-- [LM Studio JS](https://github.com/lmstudio-ai/lmstudio-js) 
-- [LingBot World](https://github.com/Robbyant/lingbot-world) 
-- [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam)
-- [MediaPipe Tasks](https://developers.google.com/edge/mediapipe/solutions) 
-- [An Alien Mind](https://openai.com/index/an-alien-mind/) <sup>Cool</sup>
-
----
-
 ## Reading List
 
 - [Git at Scale](https://cursor.com/blog/git-at-any-scale#whats-hard-about-git) <sup>Top</sup>
@@ -108,6 +107,18 @@
 - [The History of Cloud Computing, Explained](https://www.techtarget.com/whatis/feature/The-history-of-cloud-computing-explained) 
 - [Deployment Strategies: Types, Trade-offs, and How to Choose](https://circleci.com/blog/deployment-strategies-types-trade-offs-and-how-to-choose/) 
 - [systemd vs SysVinit vs OpenRC](https://cubepath.com/docs/comparison-guide/systemd-vs-sysvinit-vs-openrc)
-- [Guide to Parsing](https://tomassetti.me/guide-parsing-algorithms-terminology/) 
+- [Guide to Parsing](https://tomassetti.me/guide-parsing-algorithms-terminology/)
+
+
+### AI/ML
+
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762) 
+- [Prompt Injection Attacks](https://arxiv.org/html/2601.17548v1) 
+- [MatrAIx: Simulating the World with 8.3 Billion Persona Agents](https://arxiv.org/html/2608.04205v1) 
+- [Tragedy of the Cognitive Commons](https://arxiv.org/abs/2607.29380) 
+- [AI Agent Memory Design Guide](https://hidekazu-konishi.com/entry/ai_agent_memory_design_guide.html)
+- [Harness Engineering](https://x.com/impreiaxbt/status/2103884838474334642) 
+- [Robots, Agents, and World Models — VT Engineering](https://eng.vt.edu/magazine/stories/fall-2023/ai.html)
+- [An Alien Mind](https://openai.com/index/an-alien-mind/) <sup>Cool</sup>
 
 ----
