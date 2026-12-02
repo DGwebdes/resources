@@ -24,12 +24,13 @@ Maintained as a living document — updated as new links are added.
 
 ---
 
-## Linux & Command Line
+## Linux
 
 - [Linuxize](https://linuxize.com/) 
 - [Baeldung](https://www.baeldung.com/linux/)
 - [Bash Guide](https://tldp.org/LDP/Bash-Beginners-Guide/html/) 
-- [GNU Bash Manual](https://www.gnu.org/software/bash/manual/html_node/index.html) 
+- [GNU Bash Manual](https://www.gnu.org/software/bash/manual/html_node/index.html)
+- [Linux Filesystems](https://docs.kernel.org/filesystems/index.html) 
 
 ---
 
