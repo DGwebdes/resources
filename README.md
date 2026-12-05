@@ -88,17 +88,16 @@ Maintained as a living document — updated as new links are added.
 
 ### Spec-Driven-Development
 
+- [AIHero](https://www.aihero.dev/) 
 - [Skills](https://www.skills.sh/) 
-- [Agents.md](https://agents.md/) 
 - [Agent Skills](https://agentskills.io/home) 
 - [Prompt Engineering](https://www.promptingguide.ai/) 
-- [AI Hero](https://www.aihero.dev/) 
 
 ### Protocols & Standards
 
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
 - [Agent Client Protocol](https://agentclientprotocol.com/get-started/introduction)
-- [Agent-Agent Protocol](https://a2a-protocol.org/latest/)
+- [Agent2Agent Protocol](https://a2a-protocol.org/latest/)
 - [Agent to UI](https://a2ui.org/)
 
 ### ML Training
