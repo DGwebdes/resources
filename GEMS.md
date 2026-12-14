@@ -62,6 +62,7 @@
 - [Fast-Paced Multiplayer](https://www.gabrielgambetta.com/client-side-prediction-live-demo.html)
 - [Source Multiplayer Networking](https://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking?language=fr)
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/contents.html) <sup>Top</sup>
+- [Memory Limits and Solutions](https://wiki.nexusmods.com/index.php/2-4GB_game_memory_limits_and_solutions) 
 
 ---
 
