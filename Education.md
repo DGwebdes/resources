@@ -1,5 +1,9 @@
 # Education
 
+## Basics
+
+- [Operating Systems: Three Easy Parts](https://pages.cs.wisc.edu/~remzi/OSTEP/) 
+- [Parallel Algorithms](https://www.cs.cmu.edu/afs/cs/academic/class/15492-f07/www/) <sup>Legendary</sup>
 
 ## Web / Development
 
@@ -26,21 +30,11 @@
 - [DeepLearning.AI Courses](https://www.deeplearning.ai/courses) 
 - [Microsoft AI For Beginners](https://microsoft.github.io/AI-For-Beginners/) <sup>Free</sup>
 - [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) <sup>Free</sup>
+
+### Reading Material
 - [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/) <sup>Free</sup>
 - [Mathematics for Machine Learning](https://mml-book.github.io/) <sup>Free</sup>
-
----
-
-### Books / References
-
 - [You Don't Know JavaScript](https://github.com/getify/You-Dont-Know-JS) 
-- [Operating Systems: Three Easy Parts](https://pages.cs.wisc.edu/~remzi/OSTEP/) 
-- [Parallel Algorithms](https://www.cs.cmu.edu/afs/cs/academic/class/15492-f07/www/) <sup>Legendary</sup>
-- [Software Engineering](https://dn790001.ca.archive.org/0/items/bme-vik-konyvek/Software%20Engineering%20-%20Ian%20Sommerville.pdf) 
-- [Computer Networking A Top-Down Approach](https://qige.io/network/Kurose-7.pdf) 
-- [Structure and Interpretation of Computer Programs](https://web.mit.edu/6.001/6.037/sicp.pdf) 
-- [Real-World Bug Hunting](https://github.com/Raunaksplanet/My-CyberSecurity-Store/blob/main/Books/Real-World%20Bug%20Hunting%20-%20A%20Field%20Guide%20to%20Web%20Hacking.pdf) 
-- [Cracking the Code Interview](https://dn760101.eu.archive.org/0/items/4-programming-interviews-exposed-4th-edition/Cracking-the-Coding-Interview-6th-Edition-189-Programming-Questions-and-Solutions.pdf) 
 
 ---
 *Basically most of everything here is FREE*
