@@ -1,12 +1,9 @@
 # Computer Science & Development
 
----
+## Start Here
 
-## Algorithms & Data Structures
-
-- [VisuAlgo](https://visualgo.net/en) 
-- [ArgoMaster](https://algomaster.io/) 
-- [Javascript Algorithms](https://github.com/trekhleb/javascript-algorithms)
+- [Teach Yourself CS](https://teachyourselfcs.com/)
+- [CC4E — Computing Fundamentals](https://www.cc4e.com/)
 
 ---
 
@@ -24,6 +21,14 @@
 
 - [HPB Network](https://hpbn.co/) 
 - [Practical Networking](https://www.practicalnetworking.net/) 
+
+---
+
+## Algorithms & Data Structures
+
+- [VisuAlgo](https://visualgo.net/en) 
+- [ArgoMaster](https://algomaster.io/) 
+- [Javascript Algorithms](https://github.com/trekhleb/javascript-algorithms)
 
 ---
 
