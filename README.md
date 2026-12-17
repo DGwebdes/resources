@@ -61,6 +61,11 @@ Maintained as a living document — updated as new links are added.
 
 ### Frontend
 
+#### UX
+
+- [Patterns.dev: React](https://www.patterns.dev/react/)
+
+#### UI
 - [Simple Icons](https://simpleicons.org/?q=ram) 
 - [Fluid Type Scale](https://www.fluid-type-scale.com/)
 
