@@ -2,29 +2,21 @@
 
 ## Top-Tier GEM
 
-- [Nature of Code](https://natureofcode.com/) 
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) <sup>Top</sup>
 - [CC4E — Computing Fundamentals](https://www.cc4e.com/)
 
 ---
 
-## Programming and Development Related
-
-- [Killercoda](https://killercoda.com/) 
-- [Backstage.io](https://backstage.io/) 
-- [Happy Coding](https://happycoding.io/tutorials/)
-- [Making Software](https://www.makingsoftware.com/) <sup>Top</sup>
-- [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize) 
-- [openWakeWord](https://github.com/dscripka/openWakeWord)
----
-
 ## General
 
 - [W3Tech](https://w3techs.com/)
-- [ThousandEyes](https://www.thousandeyes.com/outages/)
+- [Nature of Code](https://natureofcode.com/) <sup>Top</sup>
+- [Happy Coding](https://happycoding.io/tutorials/)
 - [SourceMaking](https://sourcemaking.com/)
 - [Math In Code](https://learn.modernagecoders.com/blog/role-of-mathematics-programming-logical-problem-solving) 
 - [Computer Hope](https://www.computerhope.com/issues/ch001262.htm)
+- [Making Software](https://www.makingsoftware.com/) <sup>Top</sup>
+- [ThousandEyes](https://www.thousandeyes.com/outages/)
 - [RFC Editor](https://www.rfc-editor.org/) 
 
 ### Boot
@@ -73,30 +65,6 @@
 
 ---
 
-## More AI
-
-- [OpenCV](https://opencv.org/) 
-- [Voicebox](https://github.com/jamiepine/voicebox) 
-- [LM Studio JS](https://github.com/lmstudio-ai/lmstudio-js) 
-- [LingBot World](https://github.com/Robbyant/lingbot-world) 
-- [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam)
-- [MediaPipe Tasks](https://developers.google.com/edge/mediapipe/solutions) 
-
----
-
-## Websites Worth Knowing
-
-- [LinkMap](https://linkmap.in/) 
-- [Fretjam](https://www.fretjam.com/)
-- [Scriptslug](https://www.scriptslug.com/) 
-- [StudioBinder](https://www.studiobinder.com/) 
-- [The Black List](https://blcklst.com/) 
-- [Pro Writing Aid](https://prowritingaid.com/) 
-- [Game Design Documents](https://gamescrye.com/resources/game-design-documents/)
-- [Khada - Model Viewer LoL](https://modelviewer.lol/) 
-
----
-
 ## Reading List
 
 - [Git at Scale](https://cursor.com/blog/git-at-any-scale#whats-hard-about-git) <sup>Top</sup>
@@ -109,18 +77,5 @@
 - [systemd vs SysVinit vs OpenRC](https://cubepath.com/docs/comparison-guide/systemd-vs-sysvinit-vs-openrc)
 - [Guide to Parsing](https://tomassetti.me/guide-parsing-algorithms-terminology/)
 - [You Don't Know JavaScript](https://github.com/getify/You-Dont-Know-JS) 
-
-### AI/ML
-
-- [Attention Is All You Need](https://arxiv.org/abs/1706.03762) 
-- [Prompt Injection Attacks](https://arxiv.org/html/2601.17548v1) 
-- [MatrAIx: Simulating the World with 8.3 Billion Persona Agents](https://arxiv.org/html/2608.04205v1) 
-- [Tragedy of the Cognitive Commons](https://arxiv.org/abs/2607.29380) 
-- [AI Agent Memory Design Guide](https://hidekazu-konishi.com/entry/ai_agent_memory_design_guide.html)
-- [Harness Engineering](https://x.com/impreiaxbt/status/2103884838474334642) 
-- [Robots, Agents, and World Models — VT Engineering](https://eng.vt.edu/magazine/stories/fall-2023/ai.html)
-- [An Alien Mind](https://openai.com/index/an-alien-mind/) <sup>Cool</sup>
-- [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/)
-- [Mathematics for Machine Learning](https://mml-book.github.io/) <sup>Cool</sup>
 
 ----
