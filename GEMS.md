@@ -2,6 +2,8 @@
 
 ## Top-Tier GEM
 
+- [Beej's Guides](https://beej.us/guide/)
+- [Teach Yourself CS](https://teachyourselfcs.com/)
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) <sup>Top</sup>
 - [CC4E — Computing Fundamentals](https://www.cc4e.com/)
 
