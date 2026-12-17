@@ -12,7 +12,6 @@ Maintained as a living document — updated as new links are added.
 
 - [Beej's Guides](https://beej.us/guide/)
 - [Teach Yourself CS](https://teachyourselfcs.com/)
-- [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) 
 
 ---
 
@@ -60,19 +59,17 @@ Maintained as a living document — updated as new links are added.
 
 ## Web & Software Development
 
+### Frontend
+
 - [Simple Icons](https://simpleicons.org/?q=ram) 
 - [Fluid Type Scale](https://www.fluid-type-scale.com/)
 
-### Backend-side
+### Backend
 
 #### Databases
 
 - [SQLBolt](https://sqlbolt.com/) 
 - [SQLite Tutorial](https://www.sqlitetutorial.net/)
-
-### DevOps
-
-- [DevOps Roadmap](https://github.com/milanm/DevOps-Roadmap) 
 
 ---
 
@@ -88,8 +85,8 @@ Maintained as a living document — updated as new links are added.
 
 ### Spec-Driven-Development
 
-- [AIHero](https://www.aihero.dev/) 
 - [Skills](https://www.skills.sh/) 
+- [AIHero](https://www.aihero.dev/) 
 - [Agent Skills](https://agentskills.io/home) 
 - [Prompt Engineering](https://www.promptingguide.ai/) 
 
