@@ -7,13 +7,18 @@
 
 ---
 
-## OS (Linux & Windows) 
+## OS
+
+### Linux
 
 - [Linuxize](https://linuxize.com/) 
 - [Baeldung](https://www.baeldung.com/linux/)
+- [Linux Filesystems](https://docs.kernel.org/filesystems/index.html)
+
+#### Shell
+
 - [Bash Guide](https://tldp.org/LDP/Bash-Beginners-Guide/html/) 
 - [GNU Bash Manual](https://www.gnu.org/software/bash/manual/html_node/index.html)
-- [Linux Filesystems](https://docs.kernel.org/filesystems/index.html) 
 
 ---
 
