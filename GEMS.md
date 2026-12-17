@@ -25,6 +25,7 @@
 - [SourceMaking](https://sourcemaking.com/)
 - [Math In Code](https://learn.modernagecoders.com/blog/role-of-mathematics-programming-logical-problem-solving) 
 - [Computer Hope](https://www.computerhope.com/issues/ch001262.htm)
+- [RFC Editor](https://www.rfc-editor.org/) 
 
 ### Boot
 
@@ -36,7 +37,6 @@
 
 - [Learn C++](https://www.learncpp.com/)
 - [C# Player's Guide](https://online.fliphtml5.com/lvxmc/gllw/#p=1)
-- [Patterns.dev: React](https://www.patterns.dev/react/)
 - [Typescript is Like C#](https://typescript-is-like-csharp.chrlschn.dev/) 
 - [Design Patterns PHP](https://designpatternsphp.readthedocs.io/en/latest/)
 
