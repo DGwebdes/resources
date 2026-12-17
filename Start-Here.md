@@ -1,10 +1,5 @@
 # Computer Science & Development
 
-## Systems Programming & OS Internals
-
-- [Beej's Guides](https://beej.us/guide/)
-- [Teach Yourself CS](https://teachyourselfcs.com/)
-
 ---
 
 ## Algorithms & Data Structures
@@ -15,7 +10,7 @@
 
 ---
 
-## Linux
+## OS (Linux & Windows) 
 
 - [Linuxize](https://linuxize.com/) 
 - [Baeldung](https://www.baeldung.com/linux/)
