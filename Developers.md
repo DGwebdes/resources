@@ -1,0 +1,36 @@
+## Web & Software Development
+
+### Frontend
+
+#### DX
+
+- [Patterns.dev: React](https://www.patterns.dev/react/)
+
+#### UI/UX
+
+- [Simple Icons](https://simpleicons.org/?q=ram) 
+- [Fluid Type Scale](https://www.fluid-type-scale.com/)
+
+### Backend
+
+#### Databases
+
+- [SQLBolt](https://sqlbolt.com/) 
+- [SQLite Tutorial](https://www.sqlitetutorial.net/)
+
+---
+
+### Cloud & K8s
+
+- [Kubernetes CNI](https://www.tigera.io/learn/guides/kubernetes-networking/kubernetes-cni/) 
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
+- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework?hl=en) 
+
+---
+
+### Tooling and Resources 
+
+- [Killercoda](https://killercoda.com/) 
+- [Backstage.io](https://backstage.io/) 
+- [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize) 
+- [openWakeWord](https://github.com/dscripka/openWakeWord)
