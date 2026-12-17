@@ -1,14 +1,29 @@
 
 # Other Fields
 
-## Watch, Streaming & Broadcasting
+## Websites Worth Knowing
+
+- [LinkMap](https://linkmap.in/) 
+- [Fretjam](https://www.fretjam.com/)
+- [Scriptslug](https://www.scriptslug.com/) 
+- [StudioBinder](https://www.studiobinder.com/) 
+- [The Black List](https://blcklst.com/) 
+- [Pro Writing Aid](https://prowritingaid.com/) 
+- [Game Design Documents](https://gamescrye.com/resources/game-design-documents/)
+- [Khada - Model Viewer LoL](https://modelviewer.lol/) 
+
+---
+## Watch
 
 - [AnimeWaves](https://aniwaves.ru/) 
 - [Watch Series](https://watchseries.bar/home) 
-- [LoL Esports Broadcasting Guide](https://github.com/SolitudeRA/LoL-Esports-Broadcasting-Guide) 
 
 ---
+## Streaming & Broadcasting
 
+- [LoL Esports Broadcasting Guide](https://github.com/SolitudeRA/LoL-Esports-Broadcasting-Guide)
+
+---
 ## Platform Statistics & Analytics
 
 - [Streams Charts](https://streamscharts.com/overview) 
@@ -20,7 +35,6 @@
 - [SullyGnome](https://sullygnome.com/games/watched) 
 
 ---
-
 ## Psychology of...
 
 - [Psychology of Games](https://www.psychologyofgames.com/about/) 
@@ -32,7 +46,6 @@
 - [Psychology and Alchemy — C.G. Jung](https://maypoleofwisdom.com/wp-content/uploads/2021/02/collected-works-of-c.g.-jung-volume-12-psychology-and-alchemy-pdfdrive-.pdf) 
 
 ---
-
 ## Reading & Culture
 
 *Non-technical reading, and writing/music-adjacent tools — kept as one topic since it's not meant to expand.*
@@ -45,7 +58,6 @@
 - [In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia](https://pubmed.ncbi.nlm.nih.gov/42187087/)
 
 ---
-
 ## Learn Cool Stuff
 
 - [Learn Icelandic](https://icelandiconline.com/)
