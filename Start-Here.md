@@ -20,6 +20,17 @@
 - [Bash Guide](https://tldp.org/LDP/Bash-Beginners-Guide/html/) 
 - [GNU Bash Manual](https://www.gnu.org/software/bash/manual/html_node/index.html)
 
+#### Distributions
+
+- [Debian Handbook](https://www.debian.org/doc/manuals/debian-handbook/preface.en.html)
+
+### Windows
+
+#### Active Directory
+
+- [Active Directory 101](https://www.serveracademy.com/blog/active-directory-101-a-step-by-step-tutorial-for-beginners)
+- [Active Directory Guide](https://www.fortinet.com/resources/cyberglossary/active-directory)
+
 ---
 
 ## Networking
