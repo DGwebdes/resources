@@ -22,7 +22,8 @@
 
 #### Distributions
 
-- [Debian Handbook](https://www.debian.org/doc/manuals/debian-handbook/preface.en.html)
+- [Admins Handbook](https://www.debian.org/doc/manuals/debian-handbook/preface.en.html)<sup>Debian</sup>
+- [Disk Partitioning](https://docs.fedoraproject.org/en-US/quick-docs/creating-a-disk-partition-in-linux/)<sup>Fedora</sup>
 
 ### Windows
 
