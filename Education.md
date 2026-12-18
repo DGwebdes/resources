@@ -31,4 +31,12 @@
 - [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) <sup>Free</sup>
 
 ---
+
+## Video Lectures
+
+- [C Language](https://www.youtube.com/playlist?list=PLDNDhKjVG2wI) 
+- [Jeremy's IT Lab](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) <sup>CCNA</sup>
+- [Introduction to CS](https://www.youtube.com/playlist?list=PL2dWYoM7ypKy8yuOV01RGMRDEaw5sNyyz)
+
+--- 
 *Basically most of everything here is FREE*
