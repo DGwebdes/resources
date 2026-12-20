@@ -14,6 +14,7 @@ Maintained as a living document — updated as new links are added.
 - [Cybersecurity&OSINT](https://github.com/DGwebdes/resources/blob/main/SEC-OSINT.md)
 - [Awesome Resources](https://github.com/DGwebdes/resources/blob/main/AWESOME.md)
 - [Everything AI](https://github.com/DGwebdes/resources/blob/main/Everything-AI.md)
+- [Quantum Future](http://github.com/DGwebdes/resources/blob/main/Future%26Beyond.md)
 
 
 ---
