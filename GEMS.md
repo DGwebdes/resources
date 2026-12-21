@@ -4,6 +4,7 @@
 
 - [Beej's Guides](https://beej.us/guide/)
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) <sup>Top</sup>
+- [Reticulum Network](https://reticulum.network/) <sup>Top</sup>
 
 ---
 
