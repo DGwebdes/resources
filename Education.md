@@ -39,4 +39,10 @@
 - [Introduction to CS](https://www.youtube.com/playlist?list=PL2dWYoM7ypKy8yuOV01RGMRDEaw5sNyyz)
 
 --- 
+
+### Additional Learning Helpers
+
+- [Study CCNA](https://study-ccna.com/)
+
+---
 *Basically most of everything here is FREE*
