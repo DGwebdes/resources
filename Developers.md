@@ -13,18 +13,24 @@
 
 ### Backend
 
+- [Authentication vs Authorization](https://auth0.com/docs/get-started/identity-fundamentals/authentication-and-authorization)
+
 #### Databases
 
-- [SQLBolt](https://sqlbolt.com/) 
+- [SQLBolt](https://sqlbolt.com/)
 - [SQLite Tutorial](https://www.sqlitetutorial.net/)
+- [Postgre Tutorial](https://neon.com/postgresql/tutorial)
+- [GraphQL](https://www.howtographql.com/)
 
 ---
 
 ### Cloud & K8s
 
 - [Kubernetes CNI](https://www.tigera.io/learn/guides/kubernetes-networking/kubernetes-cni/) 
+- [Istio Service Mesh](https://istio.io/latest/about/service-mesh/)
 - [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
-- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework?hl=en) 
+- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework?hl=en)
+- [Traefik Cloud Proxy](https://traefik.io/traefik)
 
 ---
 
