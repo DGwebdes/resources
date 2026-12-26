@@ -26,7 +26,7 @@
 - [TeamFiltration](https://github.com/Flangvik/TeamFiltration)  Microsoft 365 / Entra spraying, recon, and exfiltration tooling.
 
 ### Active Directory & Lateral Movement
-- [Impacket](https://salsa.debian.org/python-team/packages/impacket)  Python protocol classes (SMB, MSRPC, Kerberos).
+- [Impacket](https://github.com/fortra/impacket)  Python protocol classes (SMB, MSRPC, Kerberos).
 - [BloodHound Legacy](https://github.com/SpecterOps/BloodHound-Legacy)  Active Directory attack-path graph analysis (legacy branch).
 
 ### Host Enumeration & Privilege Escalation
