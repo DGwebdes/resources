@@ -43,6 +43,7 @@
 ### Additional Learning Helpers
 
 - [Study CCNA](https://study-ccna.com/)
+- [CCNA PT Labs](https://wittynetworks.net/courses/ccna-packet-tracer-troubleshooting-labs/)
 
 ---
 *Basically most of everything here is FREE*
