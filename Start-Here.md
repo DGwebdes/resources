@@ -37,7 +37,9 @@
 ## Networking
 
 - [HPB Network](https://hpbn.co/) 
-- [Practical Networking](https://www.practicalnetworking.net/) 
+- [Practical Networking](https://www.practicalnetworking.net/)
+- [Network Lessons - OSPF](https://networklessons.com/ospf)
+- [OSPF Documentation IBM](https://www.ibm.com/docs/en/i/7.4.0?topic=routing-open-shortest-path-first)
 
 ---
 
