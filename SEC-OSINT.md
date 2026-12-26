@@ -26,7 +26,7 @@
 - [TeamFiltration](https://github.com/Flangvik/TeamFiltration) — Microsoft 365 / Entra spraying, recon, and exfiltration tooling.
 
 ### Active Directory & Lateral Movement
-- [Impacket](https://salsa.debian.org/python-team/packages/impacket) — Python protocol classes (SMB, MSRPC, Kerberos).
+- [Impacket](https://github.com/fortra/impacket) — Python protocol classes (SMB, MSRPC, Kerberos).
 - [BloodHound Legacy](https://github.com/SpecterOps/BloodHound-Legacy) — Active Directory attack-path graph analysis (legacy branch).
 
 ### Host Enumeration & Privilege Escalation
@@ -57,7 +57,7 @@
 - [OSINT Framework](https://github.com/lockfale/OSINT-Framework) — Directory of open-source intelligence sources.
 - [TCM OSINT Resources](https://github.com/TCM-Course-Resources/Open-Source-Intellingence-Resources) — Curated OSINT references and guides.
 - [Shodan Cheat Sheet](https://github.com/DAEMON-404/Shodan_Cheet-Sheet) — Query syntax and search filters for exposed assets.
-- [SpiderFoot](https://spiderrfoot.com/) — Automated OSINT collection (verify official domain before saving).
+- [SpiderFoot](https://spiderfoot.com/) — Automated OSINT collection.
 - [Maltego](https://www.maltego.com/) — Link analysis and graph investigation platform.
 - [Hunter](https://hunter.io/) — Email discovery and domain attribution.
 - [DeHashed](https://dehashed.com/) — Breach/credential exposure lookup service.
