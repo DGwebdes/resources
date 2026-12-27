@@ -32,6 +32,7 @@
 - [C# Player's Guide](https://online.fliphtml5.com/lvxmc/gllw/#p=1)
 - [Typescript is Like C#](https://typescript-is-like-csharp.chrlschn.dev/) 
 - [Design Patterns PHP](https://designpatternsphp.readthedocs.io/en/latest/)
+- [The C Programming Language](https://www.c-language.org/)
 
 ---
 
