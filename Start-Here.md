@@ -13,7 +13,8 @@
 
 - [Linuxize](https://linuxize.com/) 
 - [Baeldung](https://www.baeldung.com/linux/)
-- [Linux Filesystems](https://docs.kernel.org/filesystems/index.html)
+- [Linux Kernel - Filesystems](https://docs.kernel.org/filesystems/index.html)
+- [The Linux Documentation Project](https://tldp.org/)
 
 #### Shell
 
@@ -22,8 +23,8 @@
 
 #### Distributions
 
-- [Admins Handbook](https://www.debian.org/doc/manuals/debian-handbook/preface.en.html)<sup>Debian</sup>
-- [Disk Partitioning](https://docs.fedoraproject.org/en-US/quick-docs/creating-a-disk-partition-in-linux/)<sup>Fedora</sup>
+- [Admins Handbook](https://www.debian.org/doc/manuals/debian-handbook/preface.en.html) <sup>Debian</sup>
+- [Disk Partitioning](https://docs.fedoraproject.org/en-US/quick-docs/creating-a-disk-partition-in-linux/) <sup>Fedora</sup>
 
 ### Windows
 
@@ -66,5 +67,10 @@
 - [GitHub Open Source Guide](https://github.com/github/opensource.guide) 
 - [Microsoft Engineering Playbook](https://github.com/microsoft/code-with-engineering-playbook)
 
+--- 
+
+## Basic Security 
+
+- [SSH Academy](https://www.ssh.com/academy)
 
 ---
