@@ -26,12 +26,22 @@
 
 ---
 
-### Cloud & K8s
+### DevOps
 
-- [Kubernetes CNI](https://www.tigera.io/learn/guides/kubernetes-networking/kubernetes-cni/) 
+<sup>Server Management</sup>
+- [Nginx Guide](https://nginx.org/en/docs/beginners_guide.html)
+- [Varnish Cache Server](https://www.varnish.org/)
+- [Redis In-Memory Cache](https://redis.io/)
+
+<sup>Containers & Orchestration</sup>
+- [Docker Containers](https://docs.docker.com/)
+- [Kubernetes Docs](https://kubernetes.io/docs/home/)
+- [Kubernetes CNI](https://www.tigera.io/learn/guides/kubernetes-networking/kubernetes-cni/)
+
+### Cloud
+
 - [Istio Service Mesh](https://istio.io/latest/about/service-mesh/)
 - [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
-- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework?hl=en)
 - [Traefik Cloud Proxy](https://traefik.io/traefik)
 
 ---
