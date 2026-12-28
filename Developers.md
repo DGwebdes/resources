@@ -4,10 +4,10 @@
 
 ### Frontend
 
-<sup>DX</sup>
+<sub>DX</sub>
 - [Patterns.dev: React](https://www.patterns.dev/react/)
 
-<sup>UI/UX</sup>
+<sub>UI/UX</sub>
 - [Simple Icons](https://simpleicons.org/?q=ram) 
 - [Fluid Type Scale](https://www.fluid-type-scale.com/)
 
@@ -15,7 +15,7 @@
 
 - [Authentication vs Authorization](https://auth0.com/docs/get-started/identity-fundamentals/authentication-and-authorization)
 
-<sup>Databases</sup>
+<sub>Databases</sub>
 - [SQLBolt](https://sqlbolt.com/)
 - [SQLite Tutorial](https://www.sqlitetutorial.net/)
 - [Postgre Tutorial](https://neon.com/postgresql/tutorial)
@@ -25,24 +25,24 @@
 
 ### DevOps
 
-<sup>Server Management</sup>
+<sub>Server Management</sub>
 - [Nginx Guide](https://nginx.org/en/docs/beginners_guide.html)
 - [Varnish Cache Server](https://www.varnish.org/)
 - [Redis In-Memory Cache](https://redis.io/)
 - [Traefik Cloud Proxy](https://traefik.io/traefik)
 
-<sup>CI/CD Pipelines</sup>
+<sub>CI/CD Pipelines</sub>
 - [Jenkins](https://www.jenkins.io/)
 - [Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops)
 - [Github Actions](https://docs.github.com/en/actions) <sup>Common</sup>
 
-<sup>Containers & Orchestration</sup>
+<sub>Containers & Orchestration</sub>
 - [Containerd](https://containerd.io/)
 - [Docker Containers](https://docs.docker.com/)
 - [Kubernetes Docs](https://kubernetes.io/docs/home/)
 - [Kubernetes CNI](https://www.tigera.io/learn/guides/kubernetes-networking/kubernetes-cni/)
 
-<sup>Infrastructure as Code[IaC]</sup>
+<sub>Infrastructure as Code[IaC]</sub>
 - [Terraform](https://developer.hashicorp.com/terraform)
 - [Ansible](https://docs.ansible.com/)
 - [Istio Service Mesh](https://istio.io/latest/about/service-mesh/)
