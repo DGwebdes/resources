@@ -73,4 +73,9 @@
 
 - [SSH Academy](https://www.ssh.com/academy)
 
+## Video PLaylist
+
+- [Linux Security and Administration](https://www.youtube.com/watch?v=_WB3evmgxYA)
+- [Linux Privilege Escalation](https://www.youtube.com/watch?v=5Un3ffzokJQ) <sub>EthicalHacking Path</sub>
+
 ---
