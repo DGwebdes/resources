@@ -32,6 +32,14 @@
 
 ---
 
+## Security
+
+- [Hack The Box Academy](https://www.hackthebox.com/individuals/academy) 
+- [Portswigger Academy](https://portswigger.net/web-security)
+- [Cisco Net Academy](https://www.netacad.com/)
+
+---
+
 ## Video Lectures
 
 - [C Language](https://www.youtube.com/playlist?list=PLDNDhKjVG2wI) 
