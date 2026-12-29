@@ -2,6 +2,7 @@
 
 ## Start Here
 
+- [Beej's Guides](https://beej.us/guide/)
 - [Teach Yourself CS](https://teachyourselfcs.com/)
 - [CC4E — Computing Fundamentals](https://www.cc4e.com/)
 
