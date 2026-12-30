@@ -11,9 +11,6 @@
 
 - [W3Tech](https://w3techs.com/)
 - [RFC Editor](https://www.rfc-editor.org/) 
-- [Happy Coding](https://happycoding.io/tutorials/)
-- [SourceMaking](https://sourcemaking.com/)
-- [Making Software](https://www.makingsoftware.com/) <sup>Top</sup>
 - [ThousandEyes](https://www.thousandeyes.com/outages/)
 
 ### Boot & Hardware
