@@ -1,5 +1,8 @@
 ## Web & Software Development
 
+- [SourceMaking](https://sourcemaking.com/)
+- [Happy Coding](https://happycoding.io/tutorials/)
+- [Making Software](https://www.makingsoftware.com/) <sup>Top</sup>
 - [Design to Scale](https://designedtoscale.app/) <sup>Awesome</sup>
 
 ### Frontend
