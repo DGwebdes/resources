@@ -4,6 +4,7 @@
 
 - [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) 
 - [Operating Systems: Three Easy Parts](https://pages.cs.wisc.edu/~remzi/OSTEP/) 
+- [Microsoft C# Certification](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/)
 - [Parallel Algorithms](https://www.cs.cmu.edu/afs/cs/academic/class/15492-f07/www/) <sup>Legendary</sup>
 
 ## Web / Development
