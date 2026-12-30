@@ -40,6 +40,16 @@
 
 ---
 
+## Open University <sub>[Not Just CS]</sub>
+
+- [MIT OpenCourseWare](https://ocw.mit.edu/)
+- [Princeton Algorithms](https://algs4.cs.princeton.edu/home/)
+- [OpenLearn University](https://www.open.edu/openlearn/)
+- [OpenSource Society University](https://ossu.firebaseapp.com/#/)
+- [Universidade Aberta](https://formacao.uab.pt/?view=grid) <sup>PT</sup>
+
+---
+
 ## Video Lectures
 
 - [C Language](https://www.youtube.com/playlist?list=PLDNDhKjVG2wI) 
