@@ -12,8 +12,7 @@
 
 ### Linux
 
-- [Linuxize](https://linuxize.com/) 
-- [Baeldung](https://www.baeldung.com/linux/)
+- [Linux Commands](https://linuxcommand.org/) <sup>By: William Shotts</sup>
 - [Linux Kernel - Filesystems](https://docs.kernel.org/filesystems/index.html)
 - [The Linux Documentation Project](https://tldp.org/)
 
