@@ -56,6 +56,9 @@
 - [C Language](https://www.youtube.com/playlist?list=PLDNDhKjVG2wI) 
 - [Jeremy's IT Lab](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) <sup>CCNA</sup>
 - [Introduction to CS](https://www.youtube.com/playlist?list=PL2dWYoM7ypKy8yuOV01RGMRDEaw5sNyyz)
+- [Transformers and LLMs](https://www.youtube.com/playlist?list=PLakGfbKCei80) <sup>Stanford</sup>
+- [Neural Networks - 3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
+- [Write Your Own Operating System](https://www.youtube.com/playlist?list=PLHh55M_Kq4OApWScZyPl5HhgsTJS9MZ6M) <sup>Why Not?</sup>
 
 --- 
 
