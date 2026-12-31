@@ -31,7 +31,11 @@
 - [LM Studio JS](https://github.com/lmstudio-ai/lmstudio-js) 
 - [LingBot World](https://github.com/Robbyant/lingbot-world) 
 - [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam)
-- [MediaPipe Tasks](https://developers.google.com/edge/mediapipe/solutions) 
+- [MediaPipe Tasks](https://developers.google.com/edge/mediapipe/solutions)
+
+## AI Security
+
+- [Palo Alto AI Sec](https://www.paloaltonetworks.com/cyberpedia/ai-security)
 
 ---
 
