@@ -63,6 +63,7 @@
 
 - [Study CCNA](https://study-ccna.com/)
 - [CCNA PT Labs](https://wittynetworks.net/courses/ccna-packet-tracer-troubleshooting-labs/)
+- [Cloudflare Learning Center](https://www.cloudflare.com/learning/)
 
 ---
 *Basically most of everything here is FREE*
