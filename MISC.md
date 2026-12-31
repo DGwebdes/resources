@@ -43,7 +43,9 @@
 - [Eros and Logos — Stuart Kauffman](https://www.tandfonline.com/doi/full/10.1080/0969725X.2020.1754011) 
 - [Psychology of Intelligence Analysis](https://www.ialeia.org/docs/Psychology_of_Intelligence_Analysis.pdf) 
 - [Psychological Types — C.G. Jung](https://archive.org/details/dli.ernet.7919/page/n11/mode/2up) 
-- [Psychology and Alchemy — C.G. Jung](https://maypoleofwisdom.com/wp-content/uploads/2021/02/collected-works-of-c.g.-jung-volume-12-psychology-and-alchemy-pdfdrive-.pdf) 
+- [Psychology and Alchemy — C.G. Jung](https://maypoleofwisdom.com/wp-content/uploads/2021/02/collected-works-of-c.g.-jung-volume-12-psychology-and-alchemy-pdfdrive-.pdf)
+- [Memory Processes: Retrieval](https://nmoer.pressbooks.pub/cognitivepsychology/chapter/retrieval/) <sup>Very fitting for 2026</sup>
+- [More on Retrieval - Neuroscience](https://thedecisionlab.com/reference-guide/neuroscience/retrieval)
 
 ---
 ## Reading & Culture
