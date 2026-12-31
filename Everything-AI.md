@@ -22,9 +22,7 @@
 - [ML Console](https://mlconsole.com/) 
 - [Teachable Machine](https://teachablemachine.withgoogle.com/)
 
----
-
-## More AI
+### Cool Tools
 
 - [OpenCV](https://opencv.org/) 
 - [Voicebox](https://github.com/jamiepine/voicebox) 
@@ -33,9 +31,15 @@
 - [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam)
 - [MediaPipe Tasks](https://developers.google.com/edge/mediapipe/solutions)
 
-## AI Security
+### AI Security
 
 - [Palo Alto AI Sec](https://www.paloaltonetworks.com/cyberpedia/ai-security)
+
+### Learning Platforms
+
+- [OpenAI Academy](https://academy.openai.com/)
+- [HuggingFace Learn](https://huggingface.co/learn)
+- [Opencode Practical Guide](https://learnopencode.com/en/)
 
 ---
 
