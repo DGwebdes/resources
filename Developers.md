@@ -1,9 +1,10 @@
 ## Web & Software Development
 
-- [SourceMaking](https://sourcemaking.com/)
-- [Happy Coding](https://happycoding.io/tutorials/)
-- [Making Software](https://www.makingsoftware.com/) <sup>Top</sup>
-- [Design to Scale](https://designedtoscale.app/) <sup>Awesome</sup>
+### Basics
+
+- [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API)
+- [Version Control](https://git-scm.com/) <sup>Git</sup>
+- [Javascript Info](https://javascript.info/)
 
 ### Frontend
 
@@ -11,7 +12,8 @@
 - [Patterns.dev: React](https://www.patterns.dev/react/)
 
 <sub>UI/UX</sub>
-- [Simple Icons](https://simpleicons.org/?q=ram) 
+- [Simple Icons](https://simpleicons.org/?q=ram)
+- [Huemint Colors](https://huemint.com/)
 - [Fluid Type Scale](https://www.fluid-type-scale.com/)
 
 ### Backend
@@ -54,7 +56,17 @@
 
 ### Cloud Providers
 
+- [Azure Docs](https://learn.microsoft.com/en-us/azure/?product=popular) <sup>My Pick</sup>
 - [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)
+Note: _You can pick a different Cloud Provider, but choose one and stick with it_
+
+### Additional Awesomeness
+
+- [Learn Git](https://learngitbranching.js.org/?locale=en_US)
+- [SourceMaking](https://sourcemaking.com/)
+- [Happy Coding](https://happycoding.io/tutorials/)
+- [Design to Scale](https://designedtoscale.app/) <sup>Awesome</sup>
+- [Making Software](https://www.makingsoftware.com/) <sup>Top</sup>
 
 ---
 
@@ -63,4 +75,13 @@
 - [Killercoda](https://killercoda.com/) 
 - [Backstage.io](https://backstage.io/) 
 - [Socket Optimize](https://socket.dev/blog/introducing-socket-optimize) 
-- [openWakeWord](https://github.com/dscripka/openWakeWord)
+
+### Reading Material
+
+- [What is a Reverse Proxy](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
+- [What is an API Gateway](https://konghq.com/blog/learning-center/what-is-an-api-gateway)
+- [What is a Load Balancer](https://aws.amazon.com/what-is/load-balancing/)
+- [What are Firewalls](https://www.fortinet.com/resources/cyberglossary/firewall)
+- [What is an Application Firewall](https://www.huntress.com/cybersecurity-101/topic/what-is-an-application-firewall)
+
+---
