@@ -5,6 +5,7 @@
 - [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API)
 - [Version Control](https://git-scm.com/) <sup>Git</sup>
 - [Javascript Info](https://javascript.info/)
+- [Javascript Algorithms](https://github.com/trekhleb/javascript-algorithms)
 
 ### Frontend
 
