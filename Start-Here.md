@@ -5,6 +5,7 @@
 - [Beej's Guides](https://beej.us/guide/)
 - [Teach Yourself CS](https://teachyourselfcs.com/)
 - [CC4E — Computing Fundamentals](https://www.cc4e.com/)
+- [C/C++ Programming](https://www.cprogramming.com/)
 
 ---
 
@@ -47,8 +48,9 @@
 ## Algorithms & Data Structures
 
 - [VisuAlgo](https://visualgo.net/en) 
-- [ArgoMaster](https://algomaster.io/) 
-- [Javascript Algorithms](https://github.com/trekhleb/javascript-algorithms)
+- [ArgoMaster](https://algomaster.io/)
+- [Algorithms in C](https://www.sanfoundry.com/1000-c-algorithms-problems-programming-examples/)
+- [Algorithms Design in C](https://users.ime.usp.br/~pf/algorithms/)
 
 ---
 
